@@ -1,8 +1,6 @@
-> **Note:** Please follow the [repository conventions](https://github.com/EsriDevEvents/contributor-guides/blob/main/conventions.md#conventions-for-repositories) and [slugify](https://slugify.online/) the title of your repo
+# Syncing with Feature Services
 
-# Name of the session
-
-[Description of the session]
+This demo theater presentation focuses on recent development with the sync capability for feature services running in ArcGIS Enterprise. The presentation includes a high-level overview and explores more advanced topics, such as two-way feature service-to-feature service sync and using durable downloads when exporting data.
 
 ## Slides and recording
 
