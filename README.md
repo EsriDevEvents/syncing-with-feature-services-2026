@@ -11,7 +11,7 @@ Most of the slides are made available at [Esri Events > Proceedings](https://www
 
 ## Links from session
 
-One-way feature service-to-feature service sync blog article
+One-way feature service-to-feature service sync blog article:
 - https://www.esri.com/arcgis-blog/products/arcgis-enterprise/data-management/one-way-feature-service-to-feature-service-sync/
 
 Feature service help topics:
