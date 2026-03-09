@@ -1,1 +1,1 @@
-your_enterprise_password
+your_org_password
