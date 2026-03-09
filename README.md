@@ -7,5 +7,17 @@ This demo theater presentation focuses on recent development with the sync capab
 Most of the slides are made available at [Esri Events > Proceedings](https://www.esri.com/en-us/about/events/index/proceedings).
 
 ## Related sessions
-
 ...
+
+## Links from session
+
+One-way feature service-to-feature service sync blog article
+- https://www.esri.com/arcgis-blog/products/arcgis-enterprise/data-management/one-way-feature-service-to-feature-service-sync/
+
+Feature service help topics:
+- https://enterprise.arcgis.com/en/server/latest/publish-services/windows/prepare-data-for-offline-use.htm
+
+REST API:  
+- https://developers.arcgis.com/rest/services-reference/enterprise/create-replica.htm
+- https://developers.arcgis.com/rest/services-reference/enterprise/synchronize-replica.htm
+
